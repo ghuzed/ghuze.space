@@ -11,7 +11,9 @@ const images = [
   "./images/icon10.webp",
   "./images/icon11.webp",
   "./images/icon12.webp",
-  "./images/icon13.webp"
+  "./images/icon13.webp",
+  "./images/icon14.webp",
+  "./images/icon15.webp"
 ];
 
 const tileSize = 128;
