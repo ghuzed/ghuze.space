@@ -31,13 +31,6 @@ html, body {
 }
 
 .center-text-gradient {
-  background: linear-gradient(270deg, #ff3c3c, #ffdd3c, #3cff3c, #3cddff, #b93cff);
-  background-size: 1000% 1000%;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-.center-text-gradient {
   line-height: 50vw;
   font-size: 60vw;
   font-weight: 800;
